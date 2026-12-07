@@ -6,6 +6,7 @@ add_library(flagtuner_lib
   core/flag.cpp
   search/genome.cpp
   search/operators.cpp
+  search/genetic_algorithm.cpp
   # add each new .cpp file here
 )
 

@@ -17,6 +17,7 @@ add_executable(unit_tests
   unit/core/flag_test.cpp
   unit/search/genome_test.cpp
   unit/search/operators_test.cpp
+  unit/search/genetic_algorithm_test.cpp
   # add each new test file here
 )
 
