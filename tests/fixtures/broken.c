@@ -1,0 +1,1 @@
+int main(void) { not C } // Doesnt work, compiles and makes gcc fail 

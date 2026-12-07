@@ -8,6 +8,7 @@ add_library(flagtuner_lib
   search/operators.cpp
   search/genetic_algorithm.cpp
   core/flag_set.cpp
+  compile/compiler.cpp
 
   # add each new .cpp file here
 )
