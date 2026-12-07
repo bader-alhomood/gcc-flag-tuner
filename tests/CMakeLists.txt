@@ -18,8 +18,11 @@ add_executable(unit_tests
   unit/search/genome_test.cpp
   unit/search/operators_test.cpp
   unit/search/genetic_algorithm_test.cpp
+  unit/core/flag_set_test.cpp
   # add each new test file here
 )
+
+target_compile_definitions(unit_tests PRIVATE FLAGTUNER_SOURCE_DIR="${PROJECT_SOURCE_DIR}")
 
 target_link_libraries(unit_tests PRIVATE
   flagtuner_lib        # the code being tested
