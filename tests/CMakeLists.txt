@@ -21,6 +21,7 @@ add_executable(unit_tests
   unit/core/flag_set_test.cpp
   unit/compile/compiler_test.cpp
   unit/execute/runner_test.cpp
+  unit/evaluate/runtime_fitness_test.cpp
   # add each new test file here
 )
 

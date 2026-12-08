@@ -10,6 +10,7 @@ add_library(flagtuner_lib
   core/flag_set.cpp
   compile/compiler.cpp
   execute/runner.cpp
+  evaluate/runtime_fitness.cpp
 
   # add each new .cpp file here
 )
