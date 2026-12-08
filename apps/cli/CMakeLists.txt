@@ -1,0 +1,2 @@
+add_executable(flagtuner main.cpp)
+target_link_libraries(flagtuner PRIVATE flagtuner_lib flagtuner_options)

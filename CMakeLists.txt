@@ -27,6 +27,7 @@ target_compile_options(flagtuner_options INTERFACE
 
 # ---- Sub-folders -----------------------------------------------------------
 add_subdirectory(src)
+add_subdirectory(apps/cli)
 
 # ---- Tests -----------------------------------------------------------------
 enable_testing()
